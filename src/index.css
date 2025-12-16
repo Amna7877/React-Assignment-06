@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.counter-card {
+  background: white;
+  padding: 35px;
+  width: 320px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.counter-card h2 {
+  margin-bottom: 20px;
+  color: #4646a6;
+}
+
+.count {
+  font-size: 48px;
+  font-weight: bold;
+  color: #8d3bc4;
+  margin-bottom: 25px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.btn-group button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  background: #db1faf;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.btn-group button:hover {
+  background: #8d3bc4;
+  transform: scale(1.05);
+}
